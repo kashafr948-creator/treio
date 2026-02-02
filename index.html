@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f2f3f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: #ffffff;
+      width: 900px;
+      max-width: 95%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    }
+
+    .image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .content {
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .content h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .rating {
+      color: #ff9900;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .content p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #ff9900;
+      color: #fff;
+      text-align: center;
+      padding: 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background: #e68a00;
+    }
+
+    @media (max-width: 700px) {
+      .card {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="image">
+    <img src="https://m.media-amazon.com/images/I/717xbBQ09XL._AC_SL1500_.jpg" alt="Product">
+  </div>
+
+  <div class="content">
+    <h1>Norme 20-Piece White Artificial Tulip Bouquet (13.8")</h1>
+    <div class="rating">★★★★★ Trusted on Amazon</div>
+
+    <p>
+Brighten your space with this set of 20 handcrafted pipe cleaner tulips. Made from premium chenille fiber and flexible wire, these 13.8-inch blooms offer a unique, soft texture that never fades. Unlike standard plastic decor, these hand-woven flowers provide a "knitted" look that adds warmth and sincere emotion to any setting.
+    </p>
+
+    <a href="https://amzn.to/4adqes9" class="btn">View on Amazon</a>
+  </div>
+</div>
+
+</body>
+</html>
